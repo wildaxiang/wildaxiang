@@ -2,33 +2,40 @@
 
 © 2026 野生阿象（wildaxiang）
 
-本仓库按内容分类授权。以下许可只适用于作者有权授权的部分。文件或素材另有许可标注时，以单独标注为准。
+欢迎借鉴这里的创作方法，搭建自己的创作空间。**用这些方法或提示词独立创作的作品，不必因此采用本仓库的许可。**
 
-## 通用创作资料 · CC BY 4.0
+本仓库按内容分类授权，仅适用于作者有权授权的部分。同一文件里的不同内容可能适用不同许可。文件或素材另有标注时，以单独标注为准。
 
-以下原创内容采用[知识共享署名 4.0 国际许可协议（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)：
+| 内容 | 许可 | 商业使用 |
+| --- | --- | --- |
+| 通用创作资料、模板和 AI 提示词 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | 可以，分享时按要求署名 |
+| 原创文章、文案和个人记录 | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) | 须另行取得授权 |
+| 原创工具和程序脚本 | MIT（全文见下） | 可以，保留版权和许可声明 |
+| 品牌视觉素材、第三方内容 | 不在上述许可范围内 | 以相应权利人的授权为准 |
+
+## 哪些资料可以复用？
+
+以下资料采用 **CC BY 4.0**，允许复制、改编和分享，包括商业用途：
 
 - `AGENTS.md`、`CLAUDE.md`、`ROADMAP.md` 和 `.gitignore`。
 - `context/principles.md`、`context/creation.md` 及 `context/platforms/` 中的通用方法和模板。
 - 根目录 `README.md` 中的项目结构、使用说明和 AI 提示词，以及 `input/`、`output/`、`tools/` 中的通用说明和模板。
 
-可以复制、修改和分享，也可以用于商业用途。用这些方法或提示词独立创作的作品，无须仅因使用它们而采用本仓库的许可。
+其余原创文字采用 **CC BY-NC 4.0**，允许在非商业用途下转载、改编和分享，包括个人介绍、品牌故事、自媒体思考、灵感笔记、实践记录、文章、视频脚本和复盘。
 
-## 原创文章与个人记录 · CC BY-NC 4.0
+例如，你可以把首页的 AI 提示词改编后用于商业项目，但这不代表首页的个人故事也可以用于商业宣传。
 
-其余原创文字采用[知识共享署名－非商业性使用 4.0 国际许可协议（CC BY-NC 4.0）](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans)，包括个人介绍、品牌故事、自媒体思考、灵感笔记、实践记录、文章、脚本和复盘。
+## 分享文字和模板时怎么署名？
 
-可以在非商业用途下转载、改编和分享。超出许可范围的商业使用，请事先取得作者授权。
+请注明作者、原文链接、适用的许可及链接，保留原有的版权和许可声明。改过的地方请说明，并保留已有的修改说明。例如：
 
-### 如何署名
+> 改编自野生阿象（wildaxiang）的[《创作方法》](https://github.com/wildaxiang/wildaxiang/blob/main/context/creation.md)，© 2026 wildaxiang，采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，已调整示例。
 
-分享上述两类资料时，请注明作者、来源和适用的许可及链接，保留原有权利声明；如有修改，请说明。示例：
+转载个人文章时，请换成对应的原文链接和 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) 许可。商业授权可通过 [GitHub Issues](https://github.com/wildaxiang/wildaxiang/issues) 联系作者。
 
-> 改编自野生阿象（wildaxiang）的[创作方法](https://github.com/wildaxiang/wildaxiang/blob/main/context/creation.md)，依据 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 使用，已调整示例。
+## 原创工具与程序脚本 · MIT
 
-## 原创工具与脚本代码 · MIT
-
-本仓库中的原创工具和脚本代码适用以下 MIT 许可。复制或分发代码或其实质部分时，请保留以下版权和许可声明。
+以下许可仅适用于本仓库中的原创工具和程序脚本。复制或分发软件或其实质部分时，请保留以下版权和许可声明。
 
 ```text
 MIT License
