@@ -15,7 +15,7 @@
 
 ## 一份作品怎么存
 
-讨论中的想法和候选选题留在[灵感收件箱](../input/ideas/inbox.md)。确定要创作、开始写提纲或草稿时，再按选题建目录：`output/YYYY-MM-DD-英文短名/`。日期用开始创作的日期，只创建本次需要的文件。
+讨论中的想法和候选选题留在[灵感收件箱](../input/ideas/inbox.md)，接下来准备写的内容列入[内容输出规划](PLAN.md)。开始写提纲或草稿时，再按选题建目录：`output/YYYY-MM-DD-英文短名/`。日期用开始创作的日期，只创建本次需要的文件。
 
 - 多平台共用的内容写在 `source.md`，共享素材放 `assets/`。已有的[实践记录](../input/materials/)和[参考案例](../input/references/index.md)直接链接，关键取舍注明理由。
 - 公众号 `wechat/article.md`，X `x/post.md`，抖音 `douyin/script.md`，小红书 `xiaohongshu/note.md`。只写一条帖子时，可直接写平台稿。

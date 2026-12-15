@@ -143,7 +143,9 @@ wildaxiang/
 │   ├── references/          # 值得学习的作品与竞品
 │   ├── trends/              # 热点与趋势
 │   └── materials/           # 亲身实践与创作素材
-├── output/                  # 我的作品、各平台版本和反馈
+├── output/                  # 创作规划、作品、各平台版本和反馈
+│   ├── PLAN.md              # 接下来准备写什么
+│   └── README.md            # 创作流程、作品索引与复盘
 ├── tools/                   # 帮我减少重复劳动的工具
 ├── ROADMAP.md               # 我在哪个阶段，下一步往哪里走
 ├── AGENTS.md                # 我希望 AI 如何与我协作
@@ -152,11 +154,33 @@ wildaxiang/
 
 我把日常积累放在 `input/`，决定动笔时才在 `output/` 下按选题建目录。已有的资料直接链接过去，改稿时就能找到当初的依据。
 
+### 内容创作流程
+
+```text
+个人实践 / 热门话题 / 优秀对标 / 读者反馈
+                   ↓
+          input/ideas/inbox.md
+             灵感与候选选题
+                   ↓
+               讨论与筛选
+                   ↓
+             output/PLAN.md
+              内容输出规划
+                   ↓
+            output/作品目录/
+                正式创作
+                   ↓
+            output/README.md
+             作品索引与复盘
+                   ↓
+             新的创作灵感
+```
+
 ### 我平时怎么用
 
 - **记录灵感**：有个想法，先写进[灵感收件箱](input/ideas/inbox.md)。
 - **寻找对标**：把值得学习的作品、账号或产品放进[对标清单](input/references/index.md)，写一句具体想学什么。
-- **发现选题**：结合自己的实践、观众的提问和[热点趋势](input/trends/README.md)，找到值得讲的问题。
+- **发现选题**：结合自己的实践、观众的提问和[热点趋势](input/trends/README.md)，找到值得讲的问题。想好接下来要写什么，就放进[内容输出规划](output/PLAN.md)。
 - **记录实践**：留下遇到的问题、做过的取舍和真实结果，比如这份[创作空间搭建记录](input/materials/creator-workspace/notes.md)。
 - **开始创作**：整理素材，写出草稿。多平台共用时保留母稿，再按[各平台的特点](context/platforms/)调整表达。
 - **复盘积累**：发布后结合实际数据和读者反馈[回看作品](output/README.md#发布后怎么复盘)，决定下一次试着改什么。
