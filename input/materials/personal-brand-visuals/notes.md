@@ -2,6 +2,8 @@
 
 **进度：** [Wild Designer（野生设计师）](https://github.com/wildaxiang/wild-designer) 已开源，Skill 入口为 `skills/wild-designer/SKILL.md`。已看过部分风格样张，头像尚未定稿。这里记录「野生阿象」的设计取舍，通用工具的改进反馈给独立仓库。
 
+**项目级安装（2026-12-19）：** 已确认将完整 Skill 安装副本纳入本创作仓库的 Git 版本管理，方便查看工具与设计实践的整体变化。安装位置为 `.claude/skills/wild-designer/`，初始来源为 Wild Designer 提交 `f3b2195eb11db67a559283317d6639ff1490bbdd`，并同步了本次安装范围规则修订。通用改进仍先在源仓库维护，更新本项目副本时核对差异，不用个人偏好改写通用规则。本次纳入的是工具和自有项目校准样张，不包含本地视觉档案或私人参考图；样张不因入库而改为 MIT 授权，仍遵循 [Wild Designer 素材说明](https://github.com/wildaxiang/wild-designer/blob/main/docs/assets.md)。
+
 **试稿记录：** 前两版黑底白线 SVG 草图（单象、象与鹿）均未采用，已撤回。这是手绘尝试，不是新版 Skill 的实测结果。下一轮先确认参考图中最值得保留的细节，再比较方案。
 
 **先验证一个问题：选好头像以后，下次做横幅、封面或配图，能不能不再从头解释「我想要哪一个形象」？**
