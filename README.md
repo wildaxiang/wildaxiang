@@ -199,6 +199,14 @@ wildaxiang/
 
 </details>
 
+## 从头像到文章配图，怎么找到自己的风格？
+
+我把 [Wild Designer（野生设计师）](https://github.com/wildaxiang/wild-designer) 做成了一个开源 AI 设计 Skill。你可以先翻翻[在线风格册](https://wildaxiang.github.io/wild-designer/)，看看同一种画法用在头像、横幅和文章封面上分别是什么样。
+
+比如，安装后可以这样试：
+
+> 用 02 极简黑白，帮我设计一只好奇的小象。先比较两个头像轮廓，看看哪一个缩到评论区大小还容易认出来。
+
 ---
 
 记录成长，沉淀思考，持续创造，自由生长。
