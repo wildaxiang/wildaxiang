@@ -26,13 +26,13 @@
 | [不露脸创作者选头像的困惑](https://www.reddit.com/r/NewTubers/comments/1g01nk0/)与[反复修改缩略图的经历](https://www.reddit.com/r/NewTubers/comments/1f6hxfx/) | 有人知道要做什么内容，仍卡在视觉选择上。值得比较少量场景预览和单张大图 | 英语视频社区的个案不能代表中文图文创作者，也不证明他们需要新工具 |
 | [白日梦与诗的配图复盘](https://blog.brmys.cn/personal-ip-article-illustration-workflow) | 作者想用橙色卫衣角色，流程却取到灰外套旧版。应在生成前展示当前参考图，区分选错版本与模型画偏 | 单个案例不足以判断发生频率，也不证明建档一定比直接附图省事 |
 
-## 现有方案已经能做什么
+## 视觉方案怎么比较
 
-以下是用于设计对照实验的公开文档，不是使用效果背书。
+下面是准备验证的做法，不是实测结论。对话生成品牌包本身不当作独有卖点，重点看创作者能否选定一个方向，下次还能接着用。
 
-- [brand-launchpad](https://github.com/n3owise/brand-launchpad) 已提供三个视觉方向和 HTML 品牌预览板；[brand](https://github.com/GoldLegendW80/brand) 已把建立品牌包和复用品牌包分开；[generate-brand-vi](https://github.com/Nebutra/generate-brand-vi) 已强调先确认母版再派生资产。不能把「对话生成品牌包」当成独有卖点。
-- [小互](https://github.com/xiaohuailabs/xiaohu-illustrator/blob/HEAD/references/customize-your-ip.md) 已有替换自有角色和参考图的流程；[小黑](https://github.com/helloianneo/ian-xiaohei-illustrations) 让角色用动作讲清观点。比较时要看角色是否既认得出，又确实帮读者理解内容。
-- [WeWrite](https://github.com/imraywang/wewrite/blob/HEAD/skills/wewrite-learn/references/learn-edits.md) 区分单次修改和长期偏好；[公众号主题生成器](https://github.com/isjiamu/gzh-design-skill/blob/HEAD/references/theme-generator.md) 先给整体预览再保存规则。这里仅借鉴确认方式，不开发写作和排版引擎。
+- **第一次定方向**：用同一组候选图试两种看法：单看大图，或放进头像、横幅和配图里看。比较哪种更容易做决定。先看整体预览，确认母版后再派生其他尺寸和用途的素材。
+- **已有角色再配图**：先核对选中的角色和参考图版本，再看角色的动作能不能讲清这段内容。只看得出是同一个角色，还不够。
+- **修改后再复用**：区分这张图的临时调整和以后都想保留的偏好。先看修改后的整体效果，确认要长期沿用再更新视觉规范。这里只处理视觉选择，不扩展成写作和排版引擎。
 
 ## 第一版体验：先手动走一遍
 
