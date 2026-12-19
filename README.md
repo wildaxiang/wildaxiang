@@ -12,7 +12,7 @@
 
 ## 把想法写成作品
 
-[![创作空间：把想法写成作品，整理灵感、素材和稿件](assets/readme/creator-workspace-card.webp)](docs/creator-workspace.md)
+[![创作空间：把想法写成作品，整理灵感、素材和稿件](assets/readme/creator-workspace-card-v3.webp)](docs/creator-workspace.md)
 
 我用来整理灵感、素材和稿件的创作空间，也留下讨论中确认的想法和修改原因。你可以从自己的一个选题开始，不必复制整套目录
 
@@ -20,9 +20,9 @@
 
 ## Wild Designer · 野生设计师
 
-[![Wild Designer 野生设计师：设计头像、封面和配图，右侧展示阿象的实际作品](assets/readme/wild-designer-card.webp)](https://github.com/wildaxiang/wild-designer)
+[![Wild Designer 野生设计师：蜡笔手写标题与阿象落笔插画，提供头像、封面和配图设计](assets/readme/wild-designer-card-v3.webp)](https://github.com/wildaxiang/wild-designer)
 
-设计头像、横幅、封面和文章配图，找到并延续自己的风格。图中的小象头像和封面，就是我自己的实践成品
+设计头像、横幅、封面和文章配图，找到并延续自己的风格。这个主页的小象形象和配图，也来自我的实际设计实践
 
 [看风格样张 →](https://wildaxiang.github.io/wild-designer/) · [开始使用 →](https://github.com/wildaxiang/wild-designer#readme) · [看实际作品 →](assets/brand/总览.png)
 

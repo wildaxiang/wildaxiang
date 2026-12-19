@@ -19,11 +19,11 @@
 
 - `AGENTS.md`、`CLAUDE.md`、`ROADMAP.md` 和 `.gitignore`。
 - `context/principles.md`、`context/creation.md` 及 `context/platforms/` 中的通用方法和模板。
-- 根目录 `README.md` 中的项目结构、使用说明和 AI 提示词，以及 `input/`、`output/`、`tools/` 中的通用说明和模板。
+- 根目录 `README.md` 中的通用使用说明，以及从首页迁入 `docs/creator-workspace.md` 的项目结构、使用说明和 AI 提示词；`input/`、`output/`、`tools/` 中的通用说明和模板。该迁移不改变原有内容的授权，个人经历、品牌表达和素材仍按各自类别授权。
 
 其余原创文字采用 **CC BY-NC 4.0**，允许在非商业用途下转载、改编和分享，包括个人介绍、品牌故事、自媒体思考、灵感笔记、实践记录、文章、视频脚本和复盘。
 
-例如，你可以把首页的 AI 提示词改编后用于商业项目，但这不代表首页的个人故事也可以用于商业宣传。
+例如，你可以把[创作空间使用方式](docs/creator-workspace.md)中的 AI 提示词改编后用于商业项目，但这不代表仓库里的个人故事也可以用于商业宣传。
 
 ## 分享文字和模板时怎么署名？
 
