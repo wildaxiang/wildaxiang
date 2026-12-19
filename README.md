@@ -6,30 +6,43 @@
 
 你好，我是阿象（Axiang），一名程序员，也是个自媒体新人
 
-这里记录我的学习、创作与折腾，分享做出的作品、踩过的坑，以及能复用的开源工具
+喜欢折腾，对新鲜事物充满好奇
 
-[读第一篇文章《想做自媒体，我却迟迟没开始》](output/2026-12-19-first-post-candidates/wechat/article.md) · [看创作记录](output/README.md) · [认识阿象](context/brand.md)
+在这里分享我的学习、思考、实践，以及一路上做出来的东西
 
-## Wild Axiang · 野生阿象的创作空间
+**记录成长，沉淀思考，持续创造，自由生长。**
 
-[![创作空间：把想法写成作品，整理灵感、素材和稿件](assets/readme/creator-workspace-card-v3.webp)](https://github.com/wildaxiang/wildaxiang)
+[读第一篇文章《想做自媒体，我却迟迟没开始》](output/2026-12-19-first-post-candidates/wechat/article.md) · [认识阿象](context/brand.md)
 
-**把想法写成作品。** 我在这里整理灵感、素材和稿件，也记下和 AI 讨论后做了哪些修改、为什么改。你可以从自己的一个选题开始，不必复制整套目录。
+## Wild Axiang · 野生阿象
 
-[用 AI 搭建创作空间 →](docs/creator-workspace.md) · [看我的搭建记录 →](input/materials/creator-workspace/notes.md) · [GitHub 仓库 ↗](https://github.com/wildaxiang/wildaxiang)
+**我的自媒体工作台，也是我的长期创作档案。**
+
+[![Wild Axiang 野生阿象：自媒体工作台 · 创作档案](assets/readme/wild-axiang-card-v7.webp)](https://github.com/wildaxiang/wildaxiang)
+
+从最初的灵感到发布后的复盘，我把每个选题的素材、作品和创作时的取舍放在一起。你也可以从自己的一个选题开始。
+
+- **寻找选题**：从自己的经历和兴趣中，发现值得分享的内容。
+- **积累素材**：整理灵感、作品和反馈，让过去的积累可以反复使用。
+- **与 AI 协作**：让 AI 逐渐了解你的经历、想法和表达习惯。
+
+[使用指南 →](docs/creator-workspace.md) · [我的作品 →](output/README.md) · [GitHub 仓库 ↗](https://github.com/wildaxiang/wildaxiang)
 
 ## Wild Designer · 野生设计师
 
-[![Wild Designer 野生设计师：蜡笔手写标题与阿象落笔插画，提供头像、封面和配图设计](assets/readme/wild-designer-card-v3.webp)](https://github.com/wildaxiang/wild-designer)
+**你的专属 AI 视觉设计师。**
 
-**找到并延续自己的视觉风格。** Wild Designer 可以参考你喜欢的图片或已有作品，帮你设计头像、横幅、封面和文章配图。想看一套风格用在不同地方是什么样，可以看看这个主页上的小象。
+[![Wild Designer 野生设计师：你的专属 AI 视觉设计师](assets/readme/wild-designer-card-v4.webp)](https://github.com/wildaxiang/wild-designer)
 
-[看风格样张 →](https://wildaxiang.github.io/wild-designer/) · [看阿象的设计作品 →](assets/brand/总览.png) · [GitHub 仓库 ↗](https://github.com/wildaxiang/wild-designer)
+从一个想法、一段文字或一张参考图开始，找到并延续自己的视觉风格。
+
+- **个人 IP**：设计头像、角色与主页横幅。
+- **文章配图**：设计封面和正文插画，延续个人风格。
+- **图文与海报**：根据你的内容和参考作品进行设计与排版。
+- **电商套图**：结合商品特点，设计整套商品图。
+
+[在线风格册 →](https://wildaxiang.github.io/wild-designer/) · [设计作品 →](assets/brand/总览.png) · [GitHub 仓库 ↗](https://github.com/wildaxiang/wild-designer)
 
 ## 一起交流
 
-欢迎通过 [GitHub Issues](https://github.com/wildaxiang/wildaxiang/issues) 分享作品、提出问题，也聊聊你的做法
-
----
-
-记录成长，沉淀思考，持续创造，自由生长。
+欢迎来 [GitHub Issues](https://github.com/wildaxiang/wildaxiang/issues) 提问、分享作品，或者聊聊你在创作时遇到的难题
