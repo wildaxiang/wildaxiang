@@ -16,8 +16,6 @@
 
 ## Wild Axiang · 野生阿象
 
-**我的自媒体工作台，也是我的长期创作档案。**
-
 [![Wild Axiang 野生阿象：自媒体工作台 · 创作档案](assets/readme/wild-axiang-card-v7.webp)](https://github.com/wildaxiang/wildaxiang)
 
 从最初的灵感到发布后的复盘，我把每个选题的素材、作品和创作时的取舍放在一起。你也可以从自己的一个选题开始。
@@ -26,11 +24,9 @@
 - **积累素材**：整理灵感、作品和反馈，让过去的积累可以反复使用。
 - **与 AI 协作**：让 AI 逐渐了解你的经历、想法和表达习惯。
 
-[使用指南 →](docs/creator-workspace.md) · [我的作品 →](output/README.md) · [GitHub 仓库 ↗](https://github.com/wildaxiang/wildaxiang)
+[使用指南](docs/creator-workspace.md) · [我的作品](output/README.md) · [GitHub ↗](https://github.com/wildaxiang/wildaxiang)
 
 ## Wild Designer · 野生设计师
-
-**你的专属 AI 视觉设计师。**
 
 [![Wild Designer 野生设计师：你的专属 AI 视觉设计师](assets/readme/wild-designer-card-v4.webp)](https://github.com/wildaxiang/wild-designer)
 
@@ -41,7 +37,7 @@
 - **图文与海报**：根据你的内容和参考作品进行设计与排版。
 - **电商套图**：结合商品特点，设计整套商品图。
 
-[在线风格册 →](https://wildaxiang.github.io/wild-designer/) · [设计作品 →](assets/brand/总览.png) · [GitHub 仓库 ↗](https://github.com/wildaxiang/wild-designer)
+[在线风格册](https://wildaxiang.github.io/wild-designer/) · [设计作品](assets/brand/总览.png) · [GitHub ↗](https://github.com/wildaxiang/wild-designer)
 
 ## 一起交流
 
