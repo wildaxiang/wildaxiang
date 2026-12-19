@@ -2,7 +2,11 @@
 
 适合角色日常、轻叙事。用重心、目光与滞后的衣摆交代下一秒的动作。
 
-[查看观点插画](sample.jpg) · 看纸页翻起的弧线和飞机的朝向，散页落在后方，带出速度感。
+[查看本地六图预览](sample.jpg) · 依次为头像、横幅、有字封面、无字封面、观点、步骤。观点图观察：看纸页翻起的弧线和飞机的朝向，散页落在后方，带出速度感。
+
+[完整套图](https://wildaxiang.github.io/wild-designer/#expressive-toon) · [头像](https://wildaxiang.github.io/wild-designer/assets/expressive-toon/avatar.jpg) · [横幅](https://wildaxiang.github.io/wild-designer/assets/expressive-toon/banner.webp) · [有字封面](https://wildaxiang.github.io/wild-designer/assets/expressive-toon/cover.webp) · [无字封面](https://wildaxiang.github.io/wild-designer/assets/expressive-toon/wordless.webp) · [观点](https://wildaxiang.github.io/wild-designer/assets/expressive-toon/opinion.webp) · [步骤](https://wildaxiang.github.io/wild-designer/assets/expressive-toon/process.webp)
+
+先看本地六图校准共同语言；需要辨认细节或微调时，再打开上方对应单张原图。sample.jpg 是带用途标签的缩图拼版，不是编辑母版。原图微调按[修改规则](../../references/revision.md)执行，不能仅凭文字重画。
 
 ## 风格要点
 

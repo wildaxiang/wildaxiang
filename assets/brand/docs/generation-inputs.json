@@ -1,0 +1,123 @@
+[
+  {
+    "name": "01-avatar",
+    "inputs": [
+      "references/inputs/01-avatar.png",
+      "references/naive-crayon-medium.webp"
+    ],
+    "prompt": "prompts/01-avatar.txt",
+    "output": "masters/01-avatar.png",
+    "status": "user_approved_final",
+    "sha256": "1248e8eefa12cc66d2db1e508b21484aeb5f44904d25e384a9a58a893669c061"
+  },
+  {
+    "name": "02-x-banner",
+    "inputs": [
+      "references/inputs/02-x-banner.png",
+      "masters/01-avatar.png"
+    ],
+    "prompt": "prompts/02-x-banner.txt",
+    "output": "masters/02-x-banner.png",
+    "status": "user_approved_final",
+    "sha256": "6515e2283db6af6b4fd4a1a8cbf701e38bbbbbd74927961dacb22a91f158837c"
+  },
+  {
+    "name": "03-article-cover",
+    "inputs": [
+      "references/inputs/03-article-cover.png",
+      "masters/01-avatar.png"
+    ],
+    "prompt": "prompts/03-article-cover.txt",
+    "output": "masters/03-article-cover.png",
+    "status": "user_approved_final",
+    "sha256": "c0cecec3fb57b36978d10a32611def024d57252d2876a13dc8561f646f03039c"
+  },
+  {
+    "name": "04-wordless-cover",
+    "inputs": [
+      "references/inputs/04-wordless-cover.png",
+      "references/naive-crayon-medium.webp"
+    ],
+    "prompt": "prompts/04-wordless-cover.txt",
+    "output": "masters/04-wordless-cover.png",
+    "status": "user_approved_final",
+    "sha256": "91701e3f453645b8d19468b9a6118533047547e2ab29639d567064304efe83b4"
+  },
+  {
+    "name": "05-opinion",
+    "inputs": [
+      "references/inputs/05-opinion.png",
+      "references/naive-crayon-medium.webp"
+    ],
+    "prompt": "prompts/05-opinion.txt",
+    "output": "masters/05-opinion.png",
+    "status": "user_approved_final",
+    "sha256": "3993810ac3f93f12ec638602efcc13014980f9fd1a87254f7b438d51206121b9"
+  },
+  {
+    "name": "06-steps",
+    "inputs": [
+      "references/inputs/06-steps.png",
+      "references/naive-crayon-medium.webp"
+    ],
+    "prompt": "prompts/06-steps.txt",
+    "output": "masters/06-steps.png",
+    "status": "user_approved_final",
+    "sha256": "6faf77b9987fe9f8da29ede71b09dc2ecdec3f3fdf1b24a16f8d5e51dca9d2a3"
+  },
+  {
+    "name": "07-turnaround",
+    "inputs": [
+      "references/inputs/07-turnaround.png",
+      "masters/01-avatar.png"
+    ],
+    "prompt": "prompts/07-turnaround.txt",
+    "output": "masters/07-turnaround.png",
+    "status": "user_approved_final",
+    "sha256": "89301765dc436f38801bff905db5e6c5761ce1397193d08a0ee7750e4a7a76a1"
+  },
+  {
+    "name": "08-standing",
+    "inputs": [
+      "references/inputs/08-standing.png",
+      "references/naive-crayon-medium.webp"
+    ],
+    "prompt": "prompts/08-standing.txt",
+    "output": "masters/08-standing.png",
+    "status": "user_approved_final",
+    "sha256": "73a74518d67dc46d80b9d7095bfce02eb1e2bbb3dbabd7c47565c760bd07afa7"
+  },
+  {
+    "name": "09-walking-left",
+    "inputs": [
+      "references/inputs/09-walking-left.png",
+      "masters/01-avatar.png"
+    ],
+    "prompt": "prompts/09-walking-left.txt",
+    "output": "masters/09-walking-left.png",
+    "status": "user_approved_final",
+    "sha256": "b5acf9152b6ae8bded6af3ea08fb781ed9f8c551f084b5f61dc62ca8327aa4a6"
+  },
+  {
+    "name": "10-thinking",
+    "inputs": [
+      "references/inputs/10-thinking.png",
+      "references/naive-crayon-medium.webp"
+    ],
+    "prompt": "prompts/10-thinking.txt",
+    "output": "masters/10-thinking.png",
+    "status": "user_approved_final",
+    "sha256": "75510b58632a50c5b35f3915728d5c8ae1e0f1c357eb2091b84fb3c8baf15aad"
+  },
+  {
+    "name": "11-presenting",
+    "inputs": [
+      "references/inputs/11-presenting.png",
+      "references/naive-crayon-medium.webp"
+    ],
+    "prompt": "prompts/11-presenting.txt",
+    "output": "masters/11-presenting.png",
+    "status": "user_approved_final",
+    "sha256": "2debec0cc0ed75ee2c3994fe1d183cde1378459fc982947c7dda1a3691adec68"
+  }
+]

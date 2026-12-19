@@ -2,7 +2,11 @@
 
 适合手作、成长记录、慢生活与亲密叙事。识别点是布片如何拼接、针脚如何转弯，而非给轮廓加虚线。与纸境的硬切边、黏土的圆体不同，布片轻微起绒，线迹有穿入底布的方向。
 
-[查看观点插画](sample.jpg) · 看布片的边缘、线的粗细，以及乱线如何延伸成一颗心。
+[查看本地六图预览](sample.jpg) · 依次为头像、横幅、有字封面、无字封面、观点、步骤。观点图观察：看布片的边缘、线的粗细，以及乱线如何延伸成一颗心。
+
+[完整套图](https://wildaxiang.github.io/wild-designer/#thread-notes) · [头像](https://wildaxiang.github.io/wild-designer/assets/thread-notes/avatar.jpg) · [横幅](https://wildaxiang.github.io/wild-designer/assets/thread-notes/banner.webp) · [有字封面](https://wildaxiang.github.io/wild-designer/assets/thread-notes/cover.webp) · [无字封面](https://wildaxiang.github.io/wild-designer/assets/thread-notes/wordless.webp) · [观点](https://wildaxiang.github.io/wild-designer/assets/thread-notes/opinion.webp) · [步骤](https://wildaxiang.github.io/wild-designer/assets/thread-notes/process.webp)
+
+先看本地六图校准共同语言；需要辨认细节或微调时，再打开上方对应单张原图。sample.jpg 是带用途标签的缩图拼版，不是编辑母版。原图微调按[修改规则](../../references/revision.md)执行，不能仅凭文字重画。
 
 ## 风格要点
 

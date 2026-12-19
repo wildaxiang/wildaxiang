@@ -2,7 +2,11 @@
 
 深度评论、认知与哲学类文章。与 02 的纯剪影不同，借密度有别的刻线表现体积，不靠白色描边加发光。
 
-[查看观点插画](sample.jpg) · 看密集的银线怎样衬出一根金线，暗部为针眼留出空间。
+[查看本地六图预览](sample.jpg) · 依次为头像、横幅、有字封面、无字封面、观点、步骤。观点图观察：看密集的银线怎样衬出一根金线，暗部为针眼留出空间。
+
+[完整套图](https://wildaxiang.github.io/wild-designer/#midnight-engraving) · [头像](https://wildaxiang.github.io/wild-designer/assets/midnight-engraving/avatar.jpg) · [横幅](https://wildaxiang.github.io/wild-designer/assets/midnight-engraving/banner.webp) · [有字封面](https://wildaxiang.github.io/wild-designer/assets/midnight-engraving/cover.webp) · [无字封面](https://wildaxiang.github.io/wild-designer/assets/midnight-engraving/wordless.webp) · [观点](https://wildaxiang.github.io/wild-designer/assets/midnight-engraving/opinion.webp) · [步骤](https://wildaxiang.github.io/wild-designer/assets/midnight-engraving/process.webp)
+
+先看本地六图校准共同语言；需要辨认细节或微调时，再打开上方对应单张原图。sample.jpg 是带用途标签的缩图拼版，不是编辑母版。原图微调按[修改规则](../../references/revision.md)执行，不能仅凭文字重画。
 
 ## 风格要点
 

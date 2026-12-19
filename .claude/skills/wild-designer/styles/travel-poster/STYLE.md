@@ -2,7 +2,11 @@
 
 适合旅行、成长系列、公开发布和有明确里程碑的故事。不要把它理解为 04 复古套印换了一套颜色。这里的主角是距离：从哪里出发，穿过什么，到哪里去。
 
-[查看观点插画](sample.jpg) · 看前景红帆与远处白帆的大小差异，帆船的排列把视线带向远方。
+[查看本地六图预览](sample.jpg) · 依次为头像、横幅、有字封面、无字封面、观点、步骤。观点图观察：看前景红帆与远处白帆的大小差异，帆船的排列把视线带向远方。
+
+[完整套图](https://wildaxiang.github.io/wild-designer/#travel-poster) · [头像](https://wildaxiang.github.io/wild-designer/assets/travel-poster/avatar.jpg) · [横幅](https://wildaxiang.github.io/wild-designer/assets/travel-poster/banner.webp) · [有字封面](https://wildaxiang.github.io/wild-designer/assets/travel-poster/cover.webp) · [无字封面](https://wildaxiang.github.io/wild-designer/assets/travel-poster/wordless.webp) · [观点](https://wildaxiang.github.io/wild-designer/assets/travel-poster/opinion.webp) · [步骤](https://wildaxiang.github.io/wild-designer/assets/travel-poster/process.webp)
+
+先看本地六图校准共同语言；需要辨认细节或微调时，再打开上方对应单张原图。sample.jpg 是带用途标签的缩图拼版，不是编辑母版。原图微调按[修改规则](../../references/revision.md)执行，不能仅凭文字重画。
 
 ## 风格要点
 

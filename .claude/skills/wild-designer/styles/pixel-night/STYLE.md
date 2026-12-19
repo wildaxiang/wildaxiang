@@ -2,7 +2,11 @@
 
 适合夜间创作、独立软件、怀旧数字文化。不是给矢量图加方格滤镜，也不默认需要游戏角色。
 
-[查看观点插画](sample.jpg) · 看散页如何沿像素阶梯汇向亮点，深紫色背景托住暖色微光。
+[查看本地六图预览](sample.jpg) · 依次为头像、横幅、有字封面、无字封面、观点、步骤。观点图观察：看散页如何沿像素阶梯汇向亮点，深紫色背景托住暖色微光。
+
+[完整套图](https://wildaxiang.github.io/wild-designer/#pixel-night) · [头像](https://wildaxiang.github.io/wild-designer/assets/pixel-night/avatar.jpg) · [横幅](https://wildaxiang.github.io/wild-designer/assets/pixel-night/banner.webp) · [有字封面](https://wildaxiang.github.io/wild-designer/assets/pixel-night/cover.webp) · [无字封面](https://wildaxiang.github.io/wild-designer/assets/pixel-night/wordless.webp) · [观点](https://wildaxiang.github.io/wild-designer/assets/pixel-night/opinion.webp) · [步骤](https://wildaxiang.github.io/wild-designer/assets/pixel-night/process.webp)
+
+先看本地六图校准共同语言；需要辨认细节或微调时，再打开上方对应单张原图。sample.jpg 是带用途标签的缩图拼版，不是编辑母版。原图微调按[修改规则](../../references/revision.md)执行，不能仅凭文字重画。
 
 ## 风格要点
 

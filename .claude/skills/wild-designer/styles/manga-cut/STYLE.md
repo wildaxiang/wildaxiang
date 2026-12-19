@@ -2,7 +2,11 @@
 
 适合带转折的观点、复盘和操作故事。与 02 静态剪影、15 彩色夸张不同，重点是镜头距离和瞬间张力。
 
-[查看观点插画](sample.jpg) · 看纸页的透视和密集排线如何把视线引向漩涡中心的留白。
+[查看本地六图预览](sample.jpg) · 依次为头像、横幅、有字封面、无字封面、观点、步骤。观点图观察：看纸页的透视和密集排线如何把视线引向漩涡中心的留白。
+
+[完整套图](https://wildaxiang.github.io/wild-designer/#manga-cut) · [头像](https://wildaxiang.github.io/wild-designer/assets/manga-cut/avatar.jpg) · [横幅](https://wildaxiang.github.io/wild-designer/assets/manga-cut/banner.webp) · [有字封面](https://wildaxiang.github.io/wild-designer/assets/manga-cut/cover.webp) · [无字封面](https://wildaxiang.github.io/wild-designer/assets/manga-cut/wordless.webp) · [观点](https://wildaxiang.github.io/wild-designer/assets/manga-cut/opinion.webp) · [步骤](https://wildaxiang.github.io/wild-designer/assets/manga-cut/process.webp)
+
+先看本地六图校准共同语言；需要辨认细节或微调时，再打开上方对应单张原图。sample.jpg 是带用途标签的缩图拼版，不是编辑母版。原图微调按[修改规则](../../references/revision.md)执行，不能仅凭文字重画。
 
 ## 风格要点
 

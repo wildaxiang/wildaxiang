@@ -2,7 +2,11 @@
 
 适合软件发布、工具概念、音乐和光影实验。16 彩窗靠铅线分隔的玻璃片，本套靠一整块透明体折射背景，边缘的光才是识别点。
 
-[查看观点插画](sample.jpg) · 看玻璃球边缘的青紫色折射和台面倒影，暗部让亮边更清晰。
+[查看本地六图预览](sample.jpg) · 依次为头像、横幅、有字封面、无字封面、观点、步骤。观点图观察：看玻璃球边缘的青紫色折射和台面倒影，暗部让亮边更清晰。
+
+[完整套图](https://wildaxiang.github.io/wild-designer/#aurora-glass) · [头像](https://wildaxiang.github.io/wild-designer/assets/aurora-glass/avatar.jpg) · [横幅](https://wildaxiang.github.io/wild-designer/assets/aurora-glass/banner.webp) · [有字封面](https://wildaxiang.github.io/wild-designer/assets/aurora-glass/cover.webp) · [无字封面](https://wildaxiang.github.io/wild-designer/assets/aurora-glass/wordless.webp) · [观点](https://wildaxiang.github.io/wild-designer/assets/aurora-glass/opinion.webp) · [步骤](https://wildaxiang.github.io/wild-designer/assets/aurora-glass/process.webp)
+
+先看本地六图校准共同语言；需要辨认细节或微调时，再打开上方对应单张原图。sample.jpg 是带用途标签的缩图拼版，不是编辑母版。原图微调按[修改规则](../../references/revision.md)执行，不能仅凭文字重画。
 
 ## 风格要点
 

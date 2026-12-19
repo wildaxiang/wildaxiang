@@ -2,7 +2,11 @@
 
 适合创作复盘、反常识观点与轻松的技术故事。区别于 04 的印刷质感，本套用动作、表演和反差决定构图。
 
-[查看观点插画](sample.jpg) · 看纸页和削笔器如何沿对角线挤在一起，末端只留一个墨点。
+[查看本地六图预览](sample.jpg) · 依次为头像、横幅、有字封面、无字封面、观点、步骤。观点图观察：看纸页和削笔器如何沿对角线挤在一起，末端只留一个墨点。
+
+[完整套图](https://wildaxiang.github.io/wild-designer/#comic-motion) · [头像](https://wildaxiang.github.io/wild-designer/assets/comic-motion/avatar.jpg) · [横幅](https://wildaxiang.github.io/wild-designer/assets/comic-motion/banner.webp) · [有字封面](https://wildaxiang.github.io/wild-designer/assets/comic-motion/cover.webp) · [无字封面](https://wildaxiang.github.io/wild-designer/assets/comic-motion/wordless.webp) · [观点](https://wildaxiang.github.io/wild-designer/assets/comic-motion/opinion.webp) · [步骤](https://wildaxiang.github.io/wild-designer/assets/comic-motion/matched/process.webp)
+
+先看本地六图校准共同语言；需要辨认细节或微调时，再打开上方对应单张原图。sample.jpg 是带用途标签的缩图拼版，不是编辑母版。原图微调按[修改规则](../../references/revision.md)执行，不能仅凭文字重画。
 
 ## 风格要点
 

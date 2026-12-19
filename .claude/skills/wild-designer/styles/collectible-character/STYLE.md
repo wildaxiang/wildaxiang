@@ -2,7 +2,11 @@
 
 先定一个有辨识度的表情和不靠道具也能读懂的姿势，再确定搪胶材质、衣领和单处配色。改变动作时不要改掉关键识别点。
 
-[查看观点插画](sample.jpg) · 看圆润的翼尖和柔和的搪胶反光，橙色飞机与紫色机群朝向相反。
+[查看本地六图预览](sample.jpg) · 依次为头像、横幅、有字封面、无字封面、观点、步骤。观点图观察：看圆润的翼尖和柔和的搪胶反光，橙色飞机与紫色机群朝向相反。
+
+[完整套图](https://wildaxiang.github.io/wild-designer/#collectible-character) · [头像](https://wildaxiang.github.io/wild-designer/assets/collectible-character/avatar.jpg) · [横幅](https://wildaxiang.github.io/wild-designer/assets/collectible-character/banner.webp) · [有字封面](https://wildaxiang.github.io/wild-designer/assets/collectible-character/cover.webp) · [无字封面](https://wildaxiang.github.io/wild-designer/assets/collectible-character/wordless.webp) · [观点](https://wildaxiang.github.io/wild-designer/assets/collectible-character/opinion.webp) · [步骤](https://wildaxiang.github.io/wild-designer/assets/collectible-character/process.webp)
+
+先看本地六图校准共同语言；需要辨认细节或微调时，再打开上方对应单张原图。sample.jpg 是带用途标签的缩图拼版，不是编辑母版。原图微调按[修改规则](../../references/revision.md)执行，不能仅凭文字重画。
 
 ## 风格要点
 

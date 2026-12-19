@@ -2,14 +2,14 @@
 
 ## 实践步骤
 
-**当前：完善账号主页，并行准备首篇文章。** 用已开源的 [Wild Designer](https://github.com/wildaxiang/wild-designer) 对比头像风格，选定后再试横幅与封面，保留[设计取舍和实际反馈](../input/materials/personal-brand-visuals/notes.md)。
+**当前：账号视觉已定稿，继续完善主页，并行准备首篇文章。** 本人已上传公众号和 X 的统一头像；X 横幅与简介已在本人提供的实际页面截图中显示。后续沿用[视觉规范与品牌资产](../context/visual-identity.md)，保留[设计取舍和实际反馈](../input/materials/personal-brand-visuals/notes.md)，不再重新探索头像。
 
 | 步骤 | 完成状态 | 实践事项 |
 | --- | --- | --- |
 | 01 | ✅ 已完成 | 定下[名字](../context/brand.md)，初步想清楚写给谁看 |
 | 02 | ✅ 初版完成 | 搭建 [AI 创作空间](../input/materials/creator-workspace/notes.md)，整理灵感、素材和稿件 |
 | 03 | ✅ 已完成 | 确定[平台布局](#平台布局)：先做公众号和 X |
-| **04** | **进行中** | **完善公众号和 X 的主页**：[公众号](../context/platforms/wechat.md)和 [X](../context/platforms/x.md) 的名称和 ID 已统一，[简介](../context/brand.md#品牌表达)已定稿。接下来设置简介，对比评论区小图，选定统一头像，再设计 X 和 GitHub 个人主页横幅。把参考图、配色和需要保留的特征记入视觉卡 |
+| **04** | **进行中** | **完善公众号和 X 的主页**：[公众号](../context/platforms/wechat.md)和 [X](../context/platforms/x.md) 的名称和 ID 已统一，[简介](../context/brand.md#品牌表达)已定稿。公众号与 X 统一头像已由本人上传；本人提供的 X 实际页面已展示横幅与简介，截图范围内未见头像遮住口号或人物。视觉规范和素材已归档到[品牌资产](../context/visual-identity.md)。公众号简介设置、GitHub 个人主页横幅应用及其他设备显示尚待确认 |
 | 05 | 待完成 | 参考同阶段创作者的早期作品，从亲身经历里选题，记录取舍 |
 | 06 | 待完成 | 整理素材，和 AI 一起拟标题、写正文、改稿，保留前后版本 |
 | 07 | 待完成 | 用首篇稿件试做封面和正文配图，比较直接附头像与加上视觉卡的效果。按需试做视频封面，保留[对比图和操作记录](../input/materials/personal-brand-visuals/notes.md#留给作品的材料) |

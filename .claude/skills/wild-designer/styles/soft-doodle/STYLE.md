@@ -2,7 +2,11 @@
 
 适合陪伴、成长、轻科普。让圆润的断线和一小块浅色托住一个温和动作。
 
-[查看观点插画](sample.jpg) · 看几段浅色圆弧怎样勾出书页，嫩芽周围留出大块空白。
+[查看本地六图预览](sample.jpg) · 依次为头像、横幅、有字封面、无字封面、观点、步骤。观点图观察：看几段浅色圆弧怎样勾出书页，嫩芽周围留出大块空白。
+
+[完整套图](https://wildaxiang.github.io/wild-designer/#soft-doodle) · [头像](https://wildaxiang.github.io/wild-designer/assets/soft-doodle/avatar.jpg) · [横幅](https://wildaxiang.github.io/wild-designer/assets/soft-doodle/banner.webp) · [有字封面](https://wildaxiang.github.io/wild-designer/assets/soft-doodle/cover.webp) · [无字封面](https://wildaxiang.github.io/wild-designer/assets/soft-doodle/wordless.webp) · [观点](https://wildaxiang.github.io/wild-designer/assets/soft-doodle/opinion.webp) · [步骤](https://wildaxiang.github.io/wild-designer/assets/soft-doodle/process.webp)
+
+先看本地六图校准共同语言；需要辨认细节或微调时，再打开上方对应单张原图。sample.jpg 是带用途标签的缩图拼版，不是编辑母版。原图微调按[修改规则](../../references/revision.md)执行，不能仅凭文字重画。
 
 ## 风格要点
 

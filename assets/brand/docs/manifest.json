@@ -1,0 +1,257 @@
+[
+  {
+    "file": "applications/01-avatar.png",
+    "bytes": 501041,
+    "sha256": "8ef8407c9dd1e62e447da7cbb1522552738d08339eb8fe0f850e9cafe3c4cc93"
+  },
+  {
+    "file": "applications/02-x-banner.png",
+    "bytes": 358618,
+    "sha256": "e58ffe652756e41d94bba81ac28634a0f72e4348a3ac59fefb015a1c9986976b"
+  },
+  {
+    "file": "applications/03-article-cover.png",
+    "bytes": 371281,
+    "sha256": "2bf1af3c4bb1361bb09f47a9a8715699cb0ddeb08c52f81923cac25467b80ab1"
+  },
+  {
+    "file": "applications/04-wordless-cover.png",
+    "bytes": 632772,
+    "sha256": "58cd07e23cec176de101377d7c54d84d42388edba50b81530779dc6fd6ddc7ee"
+  },
+  {
+    "file": "applications/05-opinion.png",
+    "bytes": 403949,
+    "sha256": "45a8ec04bd791bf0320ea49fd20ebbaaf52d8261724a8b8e13fec01f5c204d17"
+  },
+  {
+    "file": "applications/06-steps.png",
+    "bytes": 357955,
+    "sha256": "d54affa3dd50bf5b196b69aa26b60a6a6ad614f7ab0328343d824054a8d6681d"
+  },
+  {
+    "file": "character/07-turnaround.png",
+    "bytes": 836600,
+    "sha256": "4ac90eae1425dc71e09afdfd785cc4ade5f5949a7190dccc68b605e10b9b91c8"
+  },
+  {
+    "file": "character/08-standing.png",
+    "bytes": 1223906,
+    "sha256": "78fc9f9bbecce59c8d5d0f343d2e9ce10112ed1b1d04ba632c8af6f1db74840e"
+  },
+  {
+    "file": "character/09-walking-left.png",
+    "bytes": 840667,
+    "sha256": "d2643d600a273c27602558f979b28a886983c26dea2cd0e4775c26ff81c0e937"
+  },
+  {
+    "file": "character/10-thinking.png",
+    "bytes": 1311367,
+    "sha256": "b00c3873b5b38b6fe606d2a3235ddbcd0c30d721ad6610f20035bb025eea32b0"
+  },
+  {
+    "file": "character/11-presenting.png",
+    "bytes": 636155,
+    "sha256": "5226c4d62d123d5e591935d72a067a445674add61085f4fcbdd705337342cf0a"
+  },
+  {
+    "file": "docs/Wild-Designer优化建议-待确认.md",
+    "bytes": 3427,
+    "sha256": "25173c9edbf41bee81c01a4fd3aae0178b88dd511ceaf8c6ccd99ed485613bb3"
+  },
+  {
+    "file": "docs/generation-inputs.json",
+    "bytes": 3804,
+    "sha256": "709ad1bfb6c2b5b3d01d311c936d98e93681fb790734d982ce48c848367c612e"
+  },
+  {
+    "file": "masters/01-avatar.png",
+    "bytes": 959445,
+    "sha256": "1248e8eefa12cc66d2db1e508b21484aeb5f44904d25e384a9a58a893669c061"
+  },
+  {
+    "file": "masters/02-x-banner.png",
+    "bytes": 1027829,
+    "sha256": "6515e2283db6af6b4fd4a1a8cbf701e38bbbbbd74927961dacb22a91f158837c"
+  },
+  {
+    "file": "masters/03-article-cover.png",
+    "bytes": 1852276,
+    "sha256": "c0cecec3fb57b36978d10a32611def024d57252d2876a13dc8561f646f03039c"
+  },
+  {
+    "file": "masters/04-wordless-cover.png",
+    "bytes": 973336,
+    "sha256": "91701e3f453645b8d19468b9a6118533047547e2ab29639d567064304efe83b4"
+  },
+  {
+    "file": "masters/05-opinion.png",
+    "bytes": 1008555,
+    "sha256": "3993810ac3f93f12ec638602efcc13014980f9fd1a87254f7b438d51206121b9"
+  },
+  {
+    "file": "masters/06-steps.png",
+    "bytes": 928803,
+    "sha256": "6faf77b9987fe9f8da29ede71b09dc2ecdec3f3fdf1b24a16f8d5e51dca9d2a3"
+  },
+  {
+    "file": "masters/07-turnaround.png",
+    "bytes": 1229604,
+    "sha256": "89301765dc436f38801bff905db5e6c5761ce1397193d08a0ee7750e4a7a76a1"
+  },
+  {
+    "file": "masters/08-standing.png",
+    "bytes": 1453539,
+    "sha256": "73a74518d67dc46d80b9d7095bfce02eb1e2bbb3dbabd7c47565c760bd07afa7"
+  },
+  {
+    "file": "masters/09-walking-left.png",
+    "bytes": 1152743,
+    "sha256": "b5acf9152b6ae8bded6af3ea08fb781ed9f8c551f084b5f61dc62ca8327aa4a6"
+  },
+  {
+    "file": "masters/10-thinking.png",
+    "bytes": 1552558,
+    "sha256": "75510b58632a50c5b35f3915728d5c8ae1e0f1c357eb2091b84fb3c8baf15aad"
+  },
+  {
+    "file": "masters/11-presenting.png",
+    "bytes": 949205,
+    "sha256": "2debec0cc0ed75ee2c3994fe1d183cde1378459fc982947c7dda1a3691adec68"
+  },
+  {
+    "file": "prompts/01-avatar.txt",
+    "bytes": 1371,
+    "sha256": "5e1800b30a703e5d68beaec42eaccee783011f27d03ba1b144bde19b4ff81928"
+  },
+  {
+    "file": "prompts/02-x-banner.txt",
+    "bytes": 1048,
+    "sha256": "6b86e61a20f49ae1ad90775bcddd0d098608357fdcfcd9b0b9a45256fcc90ecd"
+  },
+  {
+    "file": "prompts/03-article-cover.txt",
+    "bytes": 1125,
+    "sha256": "7c39bc70a94a2799067806facaf4c06d5e153a89932977d45e6ce203ca9b7552"
+  },
+  {
+    "file": "prompts/04-wordless-cover.txt",
+    "bytes": 1404,
+    "sha256": "0ba13d998272672e0a0a72899468006ba45ce1fa70b90217a177288bfa66022c"
+  },
+  {
+    "file": "prompts/05-opinion.txt",
+    "bytes": 1404,
+    "sha256": "0ba13d998272672e0a0a72899468006ba45ce1fa70b90217a177288bfa66022c"
+  },
+  {
+    "file": "prompts/06-steps.txt",
+    "bytes": 1404,
+    "sha256": "0ba13d998272672e0a0a72899468006ba45ce1fa70b90217a177288bfa66022c"
+  },
+  {
+    "file": "prompts/07-turnaround.txt",
+    "bytes": 3079,
+    "sha256": "76233ac391927ddb59fb95ed839e60d66b5ad300bd7b32f682a3b3938a6bfd0e"
+  },
+  {
+    "file": "prompts/08-standing.txt",
+    "bytes": 1404,
+    "sha256": "0ba13d998272672e0a0a72899468006ba45ce1fa70b90217a177288bfa66022c"
+  },
+  {
+    "file": "prompts/09-walking-left.txt",
+    "bytes": 1057,
+    "sha256": "4933d5b16fe636565346244f1f741c05d5f053eb94b446ab5c8e3df7d403762e"
+  },
+  {
+    "file": "prompts/10-thinking.txt",
+    "bytes": 1404,
+    "sha256": "0ba13d998272672e0a0a72899468006ba45ce1fa70b90217a177288bfa66022c"
+  },
+  {
+    "file": "prompts/11-presenting.txt",
+    "bytes": 1404,
+    "sha256": "0ba13d998272672e0a0a72899468006ba45ce1fa70b90217a177288bfa66022c"
+  },
+  {
+    "file": "references/inputs/01-avatar.png",
+    "bytes": 339167,
+    "sha256": "89218da2339f132d36d30b05e3ec7beaaedc83bb93c4143b5e2c24108826db72"
+  },
+  {
+    "file": "references/inputs/02-x-banner.png",
+    "bytes": 646616,
+    "sha256": "03f8f6aa270921a73550448d25f4f423eac219bc87103231e44ebbbb74930950"
+  },
+  {
+    "file": "references/inputs/03-article-cover.png",
+    "bytes": 1487470,
+    "sha256": "2595ee68a9744d63d49b814f44eb18daad4ef31b1825cdfae729c9e6cf2e189a"
+  },
+  {
+    "file": "references/inputs/04-wordless-cover.png",
+    "bytes": 541904,
+    "sha256": "6f6b2282134f7a5e8f3aca65a45ded836d00ffd1f48030192dd76e1394fd7666"
+  },
+  {
+    "file": "references/inputs/05-opinion.png",
+    "bytes": 286727,
+    "sha256": "d04dd078925d8557a2a105cd8d32b12e3fdb5881e58a045ea1eeaa95831c17cd"
+  },
+  {
+    "file": "references/inputs/06-steps.png",
+    "bytes": 292942,
+    "sha256": "af7b08b3da00919065615d4ffd2ee6124cac901ce0db101ea0b3cdbe6d54eef6"
+  },
+  {
+    "file": "references/inputs/07-turnaround.png",
+    "bytes": 925109,
+    "sha256": "c70a1689857a0c106467e49ed728962d6c00c840537b92c62e5e5aa878beda96"
+  },
+  {
+    "file": "references/inputs/08-standing.png",
+    "bytes": 863592,
+    "sha256": "83a10fc4ebc5b3198568a82f3b78f87a1f58ea08f6f130feff3e7a125d4b368b"
+  },
+  {
+    "file": "references/inputs/09-walking-left.png",
+    "bytes": 1209141,
+    "sha256": "0a2c732d99182d2197d69751abb7a57462221cc7002d0a409b91fc6cb331577b"
+  },
+  {
+    "file": "references/inputs/10-thinking.png",
+    "bytes": 888259,
+    "sha256": "989f31e3adde8fac7a1847ae455db56cc980c84efaac0495dde3695233b9bc1b"
+  },
+  {
+    "file": "references/inputs/11-presenting.png",
+    "bytes": 772102,
+    "sha256": "1a47699062fbc6ecb9fb5634fba8dba80a7c71545306f3ae617e4394e4a0974b"
+  },
+  {
+    "file": "references/naive-crayon-medium.webp",
+    "bytes": 237424,
+    "sha256": "f8a84fac6ed46e4a2bf93657f2c775ade1efac3f8b4786c369992438897d7deb"
+  },
+  {
+    "file": "scripts/export.py",
+    "bytes": 2019,
+    "sha256": "4832d316f74be4412c9d1ff8ddd79ec4f4d035d45e5343dde7a84ea43cf5c06f"
+  },
+  {
+    "file": "scripts/verify.py",
+    "bytes": 1272,
+    "sha256": "b25931bf63b6191938d2ed7e0855cc1b4954b5484e3c54372e50ea3c7af7b4bc"
+  },
+  {
+    "file": "总览.png",
+    "bytes": 2177612,
+    "sha256": "34745dfdd7a1abe0e99de5b78bee355991c6a89b362e190896a89a7e54e3c93d"
+  },
+  {
+    "file": "说明.md",
+    "bytes": 3602,
+    "sha256": "7ed1ce8d283b088e2a73863187e933a0c2bda4e7028c87ae6b7dca1351634b31"
+  }
+]

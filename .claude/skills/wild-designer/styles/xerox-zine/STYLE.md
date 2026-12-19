@@ -2,7 +2,11 @@
 
 适合观点、独立文化与有冲突的创作复盘。与 09 的摄影拼贴不同，拼接本身表达立场。
 
-[查看观点插画](sample.jpg) · 看剪刀、撕纸和星形缺口如何在荧光色背景上形成黑白对比。
+[查看本地六图预览](sample.jpg) · 依次为头像、横幅、有字封面、无字封面、观点、步骤。观点图观察：看剪刀、撕纸和星形缺口如何在荧光色背景上形成黑白对比。
+
+[完整套图](https://wildaxiang.github.io/wild-designer/#xerox-zine) · [头像](https://wildaxiang.github.io/wild-designer/assets/xerox-zine/avatar.jpg) · [横幅](https://wildaxiang.github.io/wild-designer/assets/xerox-zine/banner.webp) · [有字封面](https://wildaxiang.github.io/wild-designer/assets/xerox-zine/cover.webp) · [无字封面](https://wildaxiang.github.io/wild-designer/assets/xerox-zine/wordless.webp) · [观点](https://wildaxiang.github.io/wild-designer/assets/xerox-zine/opinion.webp) · [步骤](https://wildaxiang.github.io/wild-designer/assets/xerox-zine/process.webp)
+
+先看本地六图校准共同语言；需要辨认细节或微调时，再打开上方对应单张原图。sample.jpg 是带用途标签的缩图拼版，不是编辑母版。原图微调按[修改规则](../../references/revision.md)执行，不能仅凭文字重画。
 
 ## 风格要点
 

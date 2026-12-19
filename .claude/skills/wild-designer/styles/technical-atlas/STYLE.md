@@ -2,7 +2,11 @@
 
 用正投影、局部剖视和轴向分解解释构件关系。头像只保留外形与关键轴心，横幅把辅助视图排在主体一侧。主轮廓、零件线和投影线分三级。概念稿不能作为制造依据，真实尺寸和参数必须来自用户。
 
-[查看观点插画](sample.jpg) · 沿轴线看扇片、孔位和定位销的关系，比较轮廓线与辅助线的粗细。
+[查看本地六图预览](sample.jpg) · 依次为头像、横幅、有字封面、无字封面、观点、步骤。观点图观察：沿轴线看扇片、孔位和定位销的关系，比较轮廓线与辅助线的粗细。
+
+[完整套图](https://wildaxiang.github.io/wild-designer/#technical-atlas) · [头像](https://wildaxiang.github.io/wild-designer/assets/technical-atlas/avatar.jpg) · [横幅](https://wildaxiang.github.io/wild-designer/assets/technical-atlas/banner.webp) · [有字封面](https://wildaxiang.github.io/wild-designer/assets/technical-atlas/cover.webp) · [无字封面](https://wildaxiang.github.io/wild-designer/assets/technical-atlas/wordless.webp) · [观点](https://wildaxiang.github.io/wild-designer/assets/technical-atlas/opinion.webp) · [步骤](https://wildaxiang.github.io/wild-designer/assets/technical-atlas/process.webp)
+
+先看本地六图校准共同语言；需要辨认细节或微调时，再打开上方对应单张原图。sample.jpg 是带用途标签的缩图拼版，不是编辑母版。原图微调按[修改规则](../../references/revision.md)执行，不能仅凭文字重画。
 
 ## 风格要点
 

@@ -2,7 +2,11 @@
 
 适合深度评论、思考与创作方法。与 06 黏土的柔软体块不同，石料的重量和去除材料的过程是主题。
 
-[查看观点插画](sample.jpg) · 看羽毛的细刻纹与原石的粗糙断面，侧光让两种质感更分明。
+[查看本地六图预览](sample.jpg) · 依次为头像、横幅、有字封面、无字封面、观点、步骤。观点图观察：看羽毛的细刻纹与原石的粗糙断面，侧光让两种质感更分明。
+
+[完整套图](https://wildaxiang.github.io/wild-designer/#marble-study) · [头像](https://wildaxiang.github.io/wild-designer/assets/marble-study/avatar.jpg) · [横幅](https://wildaxiang.github.io/wild-designer/assets/marble-study/banner.webp) · [有字封面](https://wildaxiang.github.io/wild-designer/assets/marble-study/cover.webp) · [无字封面](https://wildaxiang.github.io/wild-designer/assets/marble-study/wordless.webp) · [观点](https://wildaxiang.github.io/wild-designer/assets/marble-study/opinion.webp) · [步骤](https://wildaxiang.github.io/wild-designer/assets/marble-study/process.webp)
+
+先看本地六图校准共同语言；需要辨认细节或微调时，再打开上方对应单张原图。sample.jpg 是带用途标签的缩图拼版，不是编辑母版。原图微调按[修改规则](../../references/revision.md)执行，不能仅凭文字重画。
 
 ## 风格要点
 

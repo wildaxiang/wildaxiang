@@ -2,7 +2,11 @@
 
 适合独立开发、产品拆解、系统思考与城市观察。用微缩空间表达模块、路径和先后。它是概念模型，不是工程图；用户需要准确的状态机、尺寸或界面时，优先用工程蓝图或真实截图。
 
-[查看观点插画](sample.jpg) · 看等角视图中的桥面怎样跨过迷宫，橙色路径与白色墙体如何分层。
+[查看本地六图预览](sample.jpg) · 依次为头像、横幅、有字封面、无字封面、观点、步骤。观点图观察：看等角视图中的桥面怎样跨过迷宫，橙色路径与白色墙体如何分层。
+
+[完整套图](https://wildaxiang.github.io/wild-designer/#iso-city) · [头像](https://wildaxiang.github.io/wild-designer/assets/iso-city/avatar.jpg) · [横幅](https://wildaxiang.github.io/wild-designer/assets/iso-city/banner.webp) · [有字封面](https://wildaxiang.github.io/wild-designer/assets/iso-city/cover.webp) · [无字封面](https://wildaxiang.github.io/wild-designer/assets/iso-city/matched/wordless.webp) · [观点](https://wildaxiang.github.io/wild-designer/assets/iso-city/matched/opinion.webp) · [步骤](https://wildaxiang.github.io/wild-designer/assets/iso-city/matched/process.webp)
+
+先看本地六图校准共同语言；需要辨认细节或微调时，再打开上方对应单张原图。sample.jpg 是带用途标签的缩图拼版，不是编辑母版。原图微调按[修改规则](../../references/revision.md)执行，不能仅凭文字重画。
 
 ## 风格要点
 

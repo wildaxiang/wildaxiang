@@ -2,7 +2,11 @@
 
 把刊物版心、字形与主体组合成一个可复用记号。头像提炼纸页负形；横幅延展翻页节奏，封面让汉字或字母与主体共用边线。无字版本用折角和翻页传递动作，不强加字母。
 
-[查看观点插画](sample.jpg) · 看红色折痕怎样从黑白书页间延伸，最后变成一架纸飞机。
+[查看本地六图预览](sample.jpg) · 依次为头像、横幅、有字封面、无字封面、观点、步骤。观点图观察：看红色折痕怎样从黑白书页间延伸，最后变成一架纸飞机。
+
+[完整套图](https://wildaxiang.github.io/wild-designer/#type-journal) · [头像](https://wildaxiang.github.io/wild-designer/assets/type-journal/matched/avatar.webp) · [横幅](https://wildaxiang.github.io/wild-designer/assets/type-journal/matched/banner.webp) · [有字封面](https://wildaxiang.github.io/wild-designer/assets/type-journal/matched/cover.webp) · [无字封面](https://wildaxiang.github.io/wild-designer/assets/type-journal/matched/wordless.webp) · [观点](https://wildaxiang.github.io/wild-designer/assets/type-journal/matched/opinion.webp) · [步骤](https://wildaxiang.github.io/wild-designer/assets/type-journal/matched/process.webp)
+
+先看本地六图校准共同语言；需要辨认细节或微调时，再打开上方对应单张原图。sample.jpg 是带用途标签的缩图拼版，不是编辑母版。原图微调按[修改规则](../../references/revision.md)执行，不能仅凭文字重画。
 
 ## 风格要点
 

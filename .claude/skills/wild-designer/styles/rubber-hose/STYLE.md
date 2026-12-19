@@ -2,7 +2,11 @@
 
 适合复古喜剧、音乐与节奏。让沉重躯干和无关节弧线形成压缩、回弹的反差。
 
-[查看观点插画](sample.jpg) · 看两边压紧的弹簧如何衬托中间的回弹，纸飞机接住向上的动势。
+[查看本地六图预览](sample.jpg) · 依次为头像、横幅、有字封面、无字封面、观点、步骤。观点图观察：看两边压紧的弹簧如何衬托中间的回弹，纸飞机接住向上的动势。
+
+[完整套图](https://wildaxiang.github.io/wild-designer/#rubber-hose) · [头像](https://wildaxiang.github.io/wild-designer/assets/rubber-hose/avatar.jpg) · [横幅](https://wildaxiang.github.io/wild-designer/assets/rubber-hose/banner.webp) · [有字封面](https://wildaxiang.github.io/wild-designer/assets/rubber-hose/cover.webp) · [无字封面](https://wildaxiang.github.io/wild-designer/assets/rubber-hose/wordless.webp) · [观点](https://wildaxiang.github.io/wild-designer/assets/rubber-hose/opinion.webp) · [步骤](https://wildaxiang.github.io/wild-designer/assets/rubber-hose/process.webp)
+
+先看本地六图校准共同语言；需要辨认细节或微调时，再打开上方对应单张原图。sample.jpg 是带用途标签的缩图拼版，不是编辑母版。原图微调按[修改规则](../../references/revision.md)执行，不能仅凭文字重画。
 
 ## 风格要点
 
