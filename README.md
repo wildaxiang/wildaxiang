@@ -12,13 +12,13 @@
 
 [![Wild Axiang · 野生阿象](assets/readme/wild-axiang-card-v7.webp)](https://github.com/wildaxiang/wildaxiang)
 
-我的自媒体工作台，也是我的长期创作档案。从灵感、素材到作品和复盘，你也可以参考我的做法，搭建属于自己的自媒体工作台。
+把灵感、素材和作品串起来，下次创作不用从头开始。
 
 **[打开工作台](https://github.com/wildaxiang/wildaxiang)** · [使用指南](docs/creator-workspace.md) · [我的作品](output/README.md)
 
 [![Wild Designer · 野生设计师](assets/readme/wild-designer-card-v4.webp)](https://github.com/wildaxiang/wild-designer)
 
-你的专属 AI 视觉设计师。从一个想法、一段文字或一张参考图开始，设计个人形象、文章配图、海报和电商套图，找到并延续自己的视觉风格。
+从头像、配图到海报和电商套图，让 AI 延续你的视觉风格。
 
 **[打开野生设计师](https://github.com/wildaxiang/wild-designer)** · [在线风格册](https://wildaxiang.github.io/wild-designer/) · [设计作品](assets/brand/总览.png)
 
