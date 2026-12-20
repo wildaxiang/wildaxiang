@@ -10,7 +10,7 @@
 
 用备忘录就能开始。下面有两段可以直接复制的提示词：还没选题用第一段，已经有作品想改进流程用第二段。
 
-[返回个人主页](../README.md) · [看第一篇作品](../output/2026-12-19-first-post-candidates/wechat/article.md)
+[返回个人主页](../README.md) · [看第一篇作品（公众号）↗](https://mp.weixin.qq.com/s/Mfm3wKwnC3SA4pCEewFe1g)
 
 <details open>
 <summary><strong>从零开始做自媒体（附 AI 提示词）</strong></summary>
