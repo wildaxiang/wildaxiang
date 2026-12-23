@@ -6,7 +6,7 @@
 
 **记录成长，沉淀思考，持续创造，自由生长。**
 
-[个人网站](https://wildaxiang.github.io/) · [看文章](https://wildaxiang.github.io/#writing) · [认识阿象](context/brand.md)
+[个人网站](https://wildaxiang.github.io/) · [看文章](https://wildaxiang.github.io/#writing) · [认识阿象](context/brand.md) · [我的路线图](ROADMAP.md)
 
 ## 最近在折腾
 

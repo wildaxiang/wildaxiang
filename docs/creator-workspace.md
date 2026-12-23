@@ -104,7 +104,7 @@ wildaxiang/
 │   └── README.md            # 创作流程、作品索引与复盘
 ├── assets/brand/            # 长期复用的头像、横幅、插画与母稿
 ├── tools/                   # 帮我减少重复劳动的工具
-├── ROADMAP.md               # 我在哪个阶段，下一步往哪里走
+├── ROADMAP.md               # 我想服务谁、做什么产品、现在走到哪一步
 ├── AGENTS.md                # 我希望 AI 如何与我协作
 └── CLAUDE.md                # Claude Code 入口
 ```
